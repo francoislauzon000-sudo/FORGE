@@ -1,0 +1,1 @@
+export default function WeeklyCalendar(){return <div className='rounded-xl p-4 bg-zinc-800'>Weekly Calendar</div>}

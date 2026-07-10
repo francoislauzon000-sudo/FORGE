@@ -1,0 +1,1 @@
+export default function StatsGrid(){return <div className='grid grid-cols-2 gap-4'><div className='bg-zinc-800 p-4 rounded-xl'>Workouts</div><div className='bg-zinc-800 p-4 rounded-xl'>Hours</div></div>}

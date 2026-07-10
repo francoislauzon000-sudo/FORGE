@@ -1,0 +1,1 @@
+export default function WorkoutCard(){return <div className='rounded-xl p-4 bg-zinc-800'>Today's Workout</div>}

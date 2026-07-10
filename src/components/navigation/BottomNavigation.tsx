@@ -1,0 +1,3 @@
+import {NavLink} from 'react-router-dom';import {House,Dumbbell,BookOpen,ChartColumn,User} from 'lucide-react';
+const items=[['/',House,'Home'],['/workout',Dumbbell,'Workout'],['/library',BookOpen,'Library'],['/progress',ChartColumn,'Progress'],['/profile',User,'Profile']];
+export default function BottomNavigation(){return <nav className='fixed bottom-0 inset-x-0 bg-zinc-900 border-t border-zinc-800'><div className='flex justify-around p-3'>{items.map(([to,Icon,label]:any)=><NavLink key={to} to={to}>{<Icon size={20}/>}<div>{label}</div></NavLink>)}</div></nav>}

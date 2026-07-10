@@ -1,0 +1,1 @@
+export default function StreakCard(){return <div className='rounded-xl p-4 bg-orange-600'>🔥 5 Day Streak</div>}

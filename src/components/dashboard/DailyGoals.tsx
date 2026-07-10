@@ -1,0 +1,1 @@
+export default function DailyGoals(){return <div className='rounded-xl p-4 bg-zinc-800'>Daily Goals</div>}
