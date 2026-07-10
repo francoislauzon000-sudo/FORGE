@@ -1,11 +1,11 @@
-import Header from "../components/dashboard/Header";
-import WorkoutCard from "../components/dashboard/WorkoutCard";
-import OverviewCard from "../components/dashboard/OverviewCard";
-import StatsGrid from "../components/dashboard/StatsGrid";
-import DailyGoals from "../components/dashboard/DailyGoals";
-import WeeklyCalendar from "../components/dashboard/WeeklyCalendar";
-import GoalsCard from "../components/dashboard/GoalsCard";
-import StreakCard from "../components/dashboard/StreakCard";
+import Header from "../components/common/Header";
+import WorkoutCard from "../components/workout/WorkoutCard";
+import OverviewCard from "../components/common/OverviewCard";
+import StatsGrid from "../components/common/StatsGrid";
+import DailyGoals from "../components/common/DailyGoals";
+import WeeklyCalendar from "../components/common/WeeklyCalendar";
+import GoalsCard from "../components/common/GoalsCard";
+import StreakCard from "../components/common/StreakCard";
 
 export default function Dashboard() {
   return (
